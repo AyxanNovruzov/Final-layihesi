@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Exo+2:wght@200;300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Exo 2', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #000;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.all-cards{
+    padding-bottom: 3vw;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+button,
+span {
+    font-family: 'Exo 2', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.card-news {
+    text-align: center;
+    width: 100%;
+    font-size: 3.36021vw;
+    margin: 0;
+    margin-bottom: 3.36021vw;
+}
+
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3.3602vw;
+    padding: 0 3.3602vw;
+}
+
+/* CARD */
+.card {
+    background: linear-gradient(180deg, #1c1c33, #0f0f1f);
+    border-radius: 1.2097vw;
+    overflow: hidden;
+    box-shadow: 0 1.0081vw 2.6882vw rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-0.4032vw);
+}
+
+/* IMAGE */
+.card-image {
+    position: relative;
+    height: 15.4570vw;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.card-content {
+    padding: 1.4785vw;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-description {
+    font-size: 0.9409vw;
+    color: #cfcfe6;
+    line-height: 1.85;
+    letter-spacing: 0.0403vw;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding-right: 0.2688vw;
+}
+
+.card-date {
+    display: flex;
+    align-items: center;
+    gap: 0.4032vw;
+    font-size: 0.8737vw;
+    color: #aaa;
+    margin-bottom: 0.6720vw;
+}
+
+.card-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.3441vw;
+    font-weight: 700;
+    margin-bottom: 0.6720vw;
+}
+
+/* LINK */
+.learn-more {
+    font-size: 1.075268vw;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 0.8065vw;
+    text-decoration: none;
+    padding: 0.8065vw 0;
+    color: #1fc3f9;
+    font-weight: 600;
+    border-radius: 0.5376vw;
+    transition: background 0.3s;
+}
+
+.learn-more:hover {
+    background: #18283b;
+}
+
+@media screen and (min-width: 360px) and (max-width: 768px) {
+    .news-container {
+        grid-template-columns: 1fr;
+        padding: 4vw 14vw;
+        gap: 6vw;
+    }
+
+    .card {
+        max-width: 86vw;
+        margin-inline: auto;
+        border-radius: 3vw;
+    }
+
+    .card-image {
+        height: 38vw;
+    }
+
+    .card-image img {
+        object-fit: cover;
+    }
+
+    .card-content {
+        padding: 4vw;
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .card-title {
+        font-size: 3.4vw;
+    }
+
+    .card-description {
+        font-size: 2.2vw;
+    }
+
+    .card-date {
+        font-size: 2.2vw;
+    }
+
+    .learn-more {
+        font-size: 2.6vw;
+        margin-top: 3vw;
+    }
+    .all-cards {
+    padding-top: 7vw
+    }
+    .card-news {
+    font-size: 5.36021vw;
+    }
+
+}

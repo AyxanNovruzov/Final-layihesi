@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NASA Dashboard</title>
+
+  <!-- Map (Leaflet) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="./Card.css">
+  <link rel="stylesheet" href="./Events.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</head>
+
+<body class="nasa-body">
+
+ <header class="view-header">
+  <div class="view-logo">
+    <img src="./images/logo-n1.png" alt="NASA Logo">
+  </div>
+
+  <nav class="view-nav">
+    <a href="./index.html">Home</a>
+    <a href="./Events.html">News & Events</a>
+    <a href="./Photo.html">Gallery</a>
+    <a href="./Data.html">Live</a>
+    </nav>
+  </header>
+
+
+  <main class="nasa-wrap">
+    <!-- Cards -->
+    <div class="all-cards">
+    <h1 class="card-news">Breaking News</h1>
+    <div class="news-container" id="news-container"></div>
+  </div>
+    <!-- DONKI -->
+    <section class="nasa-panel" id="nasa-donki-panel">
+      <div class="nasa-panel-head">
+        <h2 class="nasa-title">Space Weather (DONKI)</h2>
+        <div class="nasa-meta" id="nasa-donki-range">Last 14 days</div>
+      </div>
+
+      <div class="nasa-panel-body">
+        <div class="nasa-grid-donki">
+
+          <!-- CME -->
+          <div class="nasa-panel" id="nasa-cme-panel">
+            <div class="nasa-panel-head">
+              <h3 class="nasa-title">CME</h3>
+              <div class="nasa-meta" id="nasa-cme-count">—</div>
+            </div>
+            <div class="nasa-panel-body">
+              <div class="nasa-list" id="nasa-cme-list">
+                <div class="nasa-loading">Loading…</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FLR -->
+          <div class="nasa-panel" id="nasa-flr-panel">
+            <div class="nasa-panel-head">
+              <h3 class="nasa-title">Solar Flares (FLR)</h3>
+              <div class="nasa-meta" id="nasa-flr-count">—</div>
+            </div>
+            <div class="nasa-panel-body">
+              <div class="nasa-list" id="nasa-flr-list">
+                <div class="nasa-loading">Loading…</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EONET -->
+    <section class="nasa-panel" id="nasa-eonet-panel">
+      <div class="nasa-panel-head">
+        <h2 class="nasa-title">Natural Events (EONET)</h2>
+        <div class="nasa-meta" id="nasa-eonet-count">Loading…</div>
+      </div>
+
+      <div class="nasa-panel-body">
+        <div class="nasa-grid-eonet">
+
+          <!-- Left list -->
+          <div class="nasa-panel" id="nasa-eonet-list-panel">
+            <div class="nasa-panel-head">
+              <h3 class="nasa-title">Open events</h3>
+              <div class="nasa-meta">Showing first 5</div>
+            </div>
+            <div class="nasa-panel-body">
+              <div class="nasa-list" id="nasa-eonet-list">
+                <div class="nasa-loading">Loading…</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right map -->
+          <div class="nasa-panel" id="nasa-eonet-map-panel">
+            <div class="nasa-panel-head">
+              <h3 class="nasa-title">Map</h3>
+              <div class="nasa-meta">Markers from events</div>
+            </div>
+            <div class="nasa-panel-body">
+              <div id="nasa-map"></div>
+              <div class="nasa-text-block">Tip: each marker shows the latest known location of an event.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="./Card.js"></script>
+  <script src="./Events.js"></script>
+</body>
+
+</html>

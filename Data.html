@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Space Data</title>
+  <link rel="stylesheet" href="Data.css" />
+
+
+</head>
+
+<body>
+
+  <header class="view-header">
+  <div class="view-logo">
+    <img src="./images/logo-n1.png" alt="NASA Logo">
+  </div>
+
+  <nav class="view-nav">
+    <a href="./index.html">Home</a>
+    <a href="./Events.html">News & Events</a>
+    <a href="./Photo.html">Gallery</a>
+    <a href="./Data.html">Live</a>
+    </nav>
+  </header>
+  <div class="wrap">
+    <div class="real-time">
+      <h1>Real-Time Space Data</h1>
+      <p class="sub">Stay connected with live updates from space missions and exploration activities</p>
+    </div>
+
+    <section class="stats">
+      <div class="card">
+        <div class="iconBubble" aria-hidden="true">
+          <img src="./images/ic-wave.png" alt="">
+        </div>
+        <div class="meta">
+          <small>ISS Distance Today</small>
+          <b id="iss-distance-today">0.00 km</b>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="iconBubble" aria-hidden="true">
+          <img src="./images/icons8-location-64.png" alt="">
+        </div>
+        <div class="meta">
+          <small>ISS Coordinates</small>
+          <b id="iss-coords">—</b>
+        </div>
+      </div>
+
+
+      <div class="card">
+        <div class="iconBubble" aria-hidden="true">
+          <img src="./images/64px-White_Globe_Icon.png" alt="">
+        </div>
+        <div class="meta">
+          <small>ISS Footprint</small>
+          <b id="iss-footprint">— km</b>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="panel">
+      <div class="media">
+        <div class="badge"><span class="dot"></span> Live Feed</div>
+        <img src="./images/nasa16.webp" alt="Space / Earth view" />
+      </div>
+
+      <div class="info">
+        <div>
+          <h2>International Space Station</h2>
+          <p>
+            Experience real-time views from the International Space Station as it orbits Earth.
+            Watch astronauts conduct groundbreaking experiments and witness breathtaking views of our planet.
+          </p>
+
+          <div class="rows">
+            <div class="row">
+              <span>Altitude</span>
+              <strong id="iss-altitude">408 km</strong>
+            </div>
+            <div class="row">
+              <span>Speed</span>
+              <strong id="iss-speed">27,600 km/h</strong>
+            </div>
+            <div class="row" style="border-bottom:none;">
+              <span>Visibility</span>
+              <strong id="iss-visibility">—</strong>
+            </div>
+          </div>
+        </div>
+
+        <button class="cta" type="button" id="open-stream">
+          Watch Live Stream
+        </button>
+
+
+      </div>
+    </section>
+  </div>
+  <!-- VIDEO MODAL -->
+  <div class="modal" id="video-modal" aria-hidden="true">
+    <div class="modal-backdrop" id="close-stream"></div>
+
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Live Stream">
+      <button class="modal-close" id="close-stream-btn" aria-label="Close">
+        ✕
+      </button>
+
+      <div class="modal-video">
+        <iframe id="yt-video" title="ISS Live Stream" frameborder="0"
+          allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="Data.js"></script>
+</body>
+
+</html>

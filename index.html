@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Exploration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="view-header">
+  <div class="view-logo">
+    <img src="./images/logo-n1.png" alt="NASA Logo">
+  </div>
+
+  <nav class="view-nav">
+    <a href="./index.html">Home</a>
+    <a href="./Events.html">News & Events</a>
+    <a href="./Photo.html">Gallery</a>
+    <a href="./Data.html">Live</a>
+
+    <div class="auth-box auth-right">
+      <button class="auth-btn login" type="button" id="btn-login">Log in</button>
+      <button class="auth-btn signup" type="button" id="btn-signup">Sign up</button>
+    </div>
+  </nav>
+</header>
+
+
+
+  <section class="view-intro">
+    <div class="view-intro-bg"></div>
+    <img src="./images/yer.jpg" class="view-earth" alt="Earth" />
+
+    <div class="view-intro-content">
+      <h1>
+        Journey Beyond<br>
+        <div class="view-highlight">The</div>
+        <div>Stars</div>
+      </h1>
+
+      <p>
+        Experience the wonder of space exploration through breathtaking imagery
+        and historic moments that defined humanity’s reach beyond Earth.
+      </p>
+
+      <div class="view-actions">
+        <button class="view-btn-primary">Start Exploring</button>
+        <button class="view-btn-secondary">Watch Live</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="view-mission">
+    <div class="view-mission-bg"></div>
+
+    <div class="view-mission-container">
+      <div class="view-mission-images">
+        <img src="./images/astronaut4.webp" class="view-img img-1">
+        <img src="./images/astronout.jpg" class="view-img img-2">
+        <img src="./images/amerika.jpg" class="view-img img-3">
+      </div>
+
+      <div class="view-mission-content">
+        <h2>From Earth to the<br> Moon and Beyond</h2>
+
+        <p>
+          NASA’s missions reach far beyond the surface of our planet.
+        </p>
+
+        <p>
+          By combining science, engineering, and international collaboration,
+          NASA prepares humanity for deep-space exploration.
+        </p>
+
+        <div class="view-quote">
+          <div class="view-avatar">
+            <img src="./images/Stephen_Hawking - Copy.png">
+          </div>
+          <div>
+            <p>“To confine our attention to terrestrial matters would be to limit the human spirit.”</p>
+            <span>Stephen Hawking — Theoretical Physicist</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view-legacy">
+    <div class="view-legacy-bg"></div>
+
+    <div class="view-legacy-container">
+      <div class="view-legacy-content">
+        <h2>Humanity’s Journey<br>Into the Cosmos</h2>
+
+        <p>
+          For more than six decades, NASA has pushed the boundaries of human knowledge.
+        </p>
+
+        <p>
+          We explore not because it is easy — but because it expands what it means to be human.
+        </p>
+
+        <div class="view-quote">
+          <img src="./images/carlsagan - Copy.jpg">
+          <div>
+            <p>“Exploration is in our nature.”</p>
+            <span>Carl Sagan — Astrophysicist</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="view-legacy-images">
+        <img src="./images/nasa rocket.webp" class="view-img img-1">
+        <img src="./images/astronout2.jpg" class="view-img img-2">
+        <img src="./images/nasa9.webp" class="view-img img-3">
+      </div>
+    </div>
+  </section>
+<div class="modal" id="auth-modal" aria-hidden="true">
+  <div class="modal-backdrop" id="auth-close"></div>
+
+  <div class="modal-card auth-card" role="dialog" aria-modal="true" aria-label="Authentication">
+    <button class="modal-close" id="auth-close-btn" aria-label="Close">✕</button>
+
+    <div class="auth-head">
+      <h3 class="auth-title">Welcome</h3>
+      <p class="auth-sub">Log in or create an account to personalize your experience.</p>
+    </div>
+
+    <div class="auth-tabs" role="tablist" aria-label="Auth tabs">
+      <button class="auth-tab active" id="tab-login" type="button">Log in</button>
+      <button class="auth-tab" id="tab-signup" type="button">Sign up</button>
+    </div>
+
+    <!-- LOGIN -->
+    <form class="auth-form" id="form-login">
+      <label class="auth-label">
+        <span>Email</span>
+        <input class="auth-input" type="email" id="login-email" placeholder="you@example.com" required />
+      </label>
+
+      <label class="auth-label">
+        <span>Password</span>
+        <div class="auth-pass">
+          <input class="auth-input" type="password" id="login-pass" placeholder="••••••••" required />
+          <button class="eye" type="button" data-toggle="login-pass" aria-label="Show password">👁</button>
+        </div>
+      </label>
+
+      <div class="auth-row">
+        <label class="check">
+          <input type="checkbox" id="remember-me" />
+          <span>Remember me</span>
+        </label>
+        <button class="link" type="button" id="forgot-btn">Forgot password?</button>
+      </div>
+
+      <button class="auth-submit" type="submit">Log in</button>
+
+      <p class="auth-hint">
+        Don’t have an account?
+        <button class="link" type="button" id="switch-to-signup">Create one</button>
+      </p>
+
+      <p class="auth-msg" id="login-msg"></p>
+    </form>
+
+    <!-- SIGNUP -->
+    <form class="auth-form" id="form-signup" style="display:none;">
+      <label class="auth-label">
+        <span>Full name</span>
+        <input class="auth-input" type="text" id="signup-name" placeholder="Your name" required />
+      </label>
+
+      <label class="auth-label">
+        <span>Email</span>
+        <input class="auth-input" type="email" id="signup-email" placeholder="you@example.com" required />
+      </label>
+
+      <label class="auth-label">
+        <span>Password</span>
+        <div class="auth-pass">
+          <input class="auth-input" type="password" id="signup-pass" placeholder="Create a password" required minlength="6" />
+          <button class="eye" type="button" data-toggle="signup-pass" aria-label="Show password">👁</button>
+        </div>
+      </label>
+
+      <label class="auth-label">
+        <span>Confirm password</span>
+        <div class="auth-pass">
+          <input class="auth-input" type="password" id="signup-pass2" placeholder="Repeat password" required minlength="6" />
+          <button class="eye" type="button" data-toggle="signup-pass2" aria-label="Show password">👁</button>
+        </div>
+      </label>
+
+      <label class="check" style="margin-top: 6px;">
+        <input type="checkbox" id="agree" required />
+        <span>I agree to the terms</span>
+      </label>
+
+      <button class="auth-submit" type="submit">Create account</button>
+
+      <p class="auth-hint">
+        Already have an account?
+        <button class="link" type="button" id="switch-to-login">Log in</button>
+      </p>
+
+      <p class="auth-msg" id="signup-msg"></p>
+    </form>
+  </div>
+</div>
+
+
+  <script src="app.js"></script>
+</body>
+
+</html>

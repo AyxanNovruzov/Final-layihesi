@@ -1,5 +1,23 @@
 
 (() => {
+
+document.addEventListener("DOMContentLoaded", () => {
+  const startBtn = document.querySelector(".view-btn-primary")
+  const liveBtn = document.querySelector(".view-btn-secondary")
+
+  if (startBtn) {
+    startBtn.addEventListener("click", () => {
+      window.location.href = "./Events.html";
+    })
+  }
+
+  if (liveBtn) {
+    liveBtn.addEventListener("click", () => {
+      window.location.href = "./Data.html"
+    })
+  }
+})
+
     
   let btnLogin = document.querySelector("#btn-login");
   let btnSignup = document.querySelector("#btn-signup");
